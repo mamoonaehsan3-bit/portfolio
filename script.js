@@ -3,20 +3,6 @@ const GITHUB_USER = "mamoonaehsan3-bit"; // <-- change to your GitHub username
 
 const projects = [
   {
-    title: "React Recipe Finder",
-    desc: "React app that searches recipes from an API, with a recipe popup and saved favourites.",
-    tags: ["React", "Hooks", "API"],
-    type: "app", icon: "🍲", color: "#ffe4d6",
-    repo: "react-recipe-finder",
-  },
-  {
-    title: "Node.js Tasks API",
-    desc: "REST API with Express: CRUD, filters, validation middleware, error handling and tests.",
-    tags: ["Node.js", "Express", "REST API"],
-    type: "app", icon: "🗂️", color: "#dff3e4",
-    repo: "node-express-tasks-api", noDemo: true,
-  },
-  {
     title: "Bootstrap IT Academy",
     desc: "Bootstrap 5 website with carousel, course filters, enrollment modal and form validation.",
     tags: ["Bootstrap 5", "JavaScript"],
