@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mamoona Ehsan — Web Developer & Designer. Portfolio of websites, web apps and templates.">
+  <title>Mamoona Ehsan | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Mamoona<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero container" id="home">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Mamoona Ehsan</h1>
+      <h2 class="typed-line">I build <span id="typed"></span><span class="cursor">|</span></h2>
+      <p class="hero-text">
+        Web developer from Layyah, Pakistan. I turn creative ideas into fast,
+        responsive and good-looking websites using HTML, CSS and JavaScript.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-outline">Hire me</a>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section container reveal" id="about">
+      <h2 class="section-title">About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I hold a <strong>BS in Computer Science from KFUEIT</strong> and work as a
+            <strong>web developer at Fusion Tech</strong>, a software house in Layyah.
+          </p>
+          <p>
+            I love building websites, learning new technologies and designing
+            templates. I also work as a freelance web developer and Canva designer.
+          </p>
+        </div>
+        <ul class="stats">
+          <li><strong data-count="6">0</strong><span>GitHub projects</span></li>
+          <li><strong data-count="3">0</strong><span>Core languages</span></li>
+          <li><strong data-count="100">0</strong><span>% responsive</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section container reveal" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div class="skill"><span>HTML5</span><div class="bar"><i style="--w:95%"></i></div></div>
+        <div class="skill"><span>CSS3 / Flexbox / Grid</span><div class="bar"><i style="--w:90%"></i></div></div>
+        <div class="skill"><span>JavaScript (ES6+)</span><div class="bar"><i style="--w:80%"></i></div></div>
+        <div class="skill"><span>Responsive design</span><div class="bar"><i style="--w:90%"></i></div></div>
+        <div class="skill"><span>Git &amp; GitHub</span><div class="bar"><i style="--w:75%"></i></div></div>
+        <div class="skill"><span>Canva design</span><div class="bar"><i style="--w:85%"></i></div></div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section container reveal" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="website">Websites</button>
+        <button class="chip" data-filter="app">JS Apps</button>
+        <button class="chip" data-filter="template">Templates</button>
+      </div>
+      <div class="project-grid" id="projectGrid"><!-- filled by script.js --></div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section container reveal" id="contact">
+      <h2 class="section-title">Let's work together</h2>
+      <p class="contact-intro">Have a project in mind? Send me a message and I'll reply soon.</p>
+      <!-- Replace YOUR_FORM_ID with your free Formspree form id (formspree.io) -->
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mamoona Ehsan. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="socials">
+        <a href="https://github.com/mamoonaehsan3-bit" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
