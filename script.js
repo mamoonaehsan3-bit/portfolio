@@ -3,6 +3,34 @@ const GITHUB_USER = "mamoonaehsan3-bit"; // <-- change to your GitHub username
 
 const projects = [
   {
+    title: "React Recipe Finder",
+    desc: "React app that searches recipes from an API, with a recipe popup and saved favourites.",
+    tags: ["React", "Hooks", "API"],
+    type: "app", icon: "🍲", color: "#ffe4d6",
+    repo: "react-recipe-finder",
+  },
+  {
+    title: "Node.js Tasks API",
+    desc: "REST API with Express: CRUD, filters, validation middleware, error handling and tests.",
+    tags: ["Node.js", "Express", "REST API"],
+    type: "app", icon: "🗂️", color: "#dff3e4",
+    repo: "node-express-tasks-api", noDemo: true,
+  },
+  {
+    title: "Bootstrap IT Academy",
+    desc: "Bootstrap 5 website with carousel, course filters, enrollment modal and form validation.",
+    tags: ["Bootstrap 5", "JavaScript"],
+    type: "website", icon: "🎓", color: "#e6defa",
+    repo: "bootstrap-it-academy",
+  },
+  {
+    title: "Tailwind Landing Page",
+    desc: "SaaS landing page in Tailwind CSS with dark mode, pricing switch and interactive preview.",
+    tags: ["Tailwind CSS", "Dark mode"],
+    type: "website", icon: "✅", color: "#dbe7ff",
+    repo: "tailwind-landing-page",
+  },
+  {
     title: "Tulips Jewellery Shop",
     desc: "Online jewellery store with product filters, a cart saved in localStorage and WhatsApp ordering.",
     tags: ["HTML", "CSS", "JavaScript"],
@@ -52,7 +80,7 @@ function renderProjects(filter = "all") {
         <p>${p.desc}</p>
         <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>
         <div class="card-links">
-          <a href="https://${GITHUB_USER}.github.io/${p.repo}/" target="_blank" rel="noopener">Live demo ↗</a>
+          ${p.noDemo ? "" : `<a href="https://${GITHUB_USER}.github.io/${p.repo}/" target="_blank" rel="noopener">Live demo ↗</a>`}
           <a href="https://github.com/${GITHUB_USER}/${p.repo}" target="_blank" rel="noopener">Code ↗</a>
         </div>
       </div>
