@@ -45,11 +45,11 @@ const projects = [
     repo: "marketing-agency-website",
   },
   {
-    title: "Urdu Kids Stories",
-    desc: "Video library of Urdu stories for kids with categories, search and a video player popup.",
-    tags: ["HTML", "CSS", "YouTube embed"],
-    type: "website", icon: "📚", color: "#efe2fd",
-    repo: "urdu-kids-stories",
+    title: "Real Estate Listings",
+    desc: "Property website with buy/rent tabs, filters, saved favourites and an installment calculator.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    type: "website", icon: "🏡", color: "#ccfbf1",
+    repo: "real-estate-listings",
   },
 ];
 
